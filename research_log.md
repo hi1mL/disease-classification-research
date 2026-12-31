@@ -22,13 +22,6 @@
 - Cite: Wang et al., CVPR 2017
 
 **CheXpert**: 224,316 X-rays, 65,240 patients (Stanford, 2002–2017)
-- Source: Stanford AIMI, requires login + research use agreement (registered: ____)
-- Working copy: Kaggle "CheXpert-v1.0-small" (11.47 GB, unofficial mirror)
-- Patient ID parsed from `Path`; labels 1 / 0 / -1 (uncertain) / blank
-- Valid set is radiologist-labeled but small (~200 patients)
-- Cite: Irvin et al., AAAI 2019
-
-**CheXpert**: 224,316 X-rays, 65,240 patients (Stanford, 2002–2017)
 - Official source: Stanford AIMI, requires login + research use agreement (registered: 2026-12-30)
 - Official download unavailable: returns "BlobNotFound" error; AIMI site now points to Redivis, where only CheXpert Plus is listed.
 - Working copy: Kaggle "CheXpert-v1.0-small" (11.47 GB), an unofficial re-upload, not distributed by Stanford. Used for personal, non-commercial learning; will switch to the official source if access becomes available.
