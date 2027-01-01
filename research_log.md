@@ -75,3 +75,8 @@
 - **Found:** NIH is open access; the metadata file is now `Data_Entry_2017_v2020.csv`. CheXpert needs Stanford registration; the official download is 471 GB, so I'll use the 11.47 GB Kaggle mirror. CheXpert has a "Support Devices" label that could help with H3.
 - **Problems:** None yet.
 - **Next:** Register with Stanford AIMI. Read Zech 2018 and Oakden-Rayner 2020. Set up a Kaggle notebook with both datasets attached.
+
+### 2026-12-31
+- **Did:** Completed CheXpert data audit. Nearly completed NIH audit.
+- **Found:** 223,414 training images from 64,540 patients; 65.0% of patients have multiple images; labels are 1, 0, -1, NaN; 85.5% frontal, 14.5% lateral; 59.4% male, 40.6% female, one unknown; no patient overlap between training and validation 
+- **Next:** Finish NIH audit; compare label prevalence across datasets.
